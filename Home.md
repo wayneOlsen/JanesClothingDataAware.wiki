@@ -1,0 +1,2 @@
+Welcome to the JanesClothingDataAware wiki!
+This project is a test for setting up a repository. The Janes Clothing project is a data aware implementation of a clothing store database with customers and products.
